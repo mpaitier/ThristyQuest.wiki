@@ -14,7 +14,7 @@ La principale différence par rapport à notre première ébauche de projet est 
 
 ### Ce qui a été fait 
 * Interactions générales :
-  * Barres de navigations en bas et en haut de l'écran
+  * Barres de navigations en [bas](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/BottomNavBar.kt) et en haut de l'écran
   * Redirection vers une ligue si interaction
 * Menu principal : 
 * Menu du profil : 
