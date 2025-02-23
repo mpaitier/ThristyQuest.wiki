@@ -14,12 +14,12 @@ La principale différence par rapport à notre première ébauche de projet est 
 
 ### Ce qui a été fait 
 * Interactions générales :
-  * Barres de navigations en [bas](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/BottomNavBar.kt) et en haut de l'écran
+  * Barres de navigations en [bas](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/BottomNavBar.kt) et en [haut](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/TopBar.kt) de l'écran
   * Redirection vers une ligue si interaction
-* Menu principal : 
-* Menu du profil : 
+* [Menu principal](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/MainMenuScreen.kt) : 
+* [Menu du profil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/ProfileScreen.kt) : 
 * Menu social : 
-  * Accueil : 
+  * [Accueil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/social/SocialScreen.kt) : 
     * Barre de recherche qui permet d'afficher les utilisateurs
     * Ajout rapide d'ami depuis la recherche (bière qui se vide et se rempli en fonction de l'état de l'amitié)
     * Affichage des ligues de l'utilisateur et son nombre; chaque ligue affiche sa photo, son nom, son nombre d'utilisateurs et la position de l'utilisateur
@@ -28,16 +28,16 @@ La principale différence par rapport à notre première ébauche de projet est 
       * Ajout par l'entrée d'un code
     * Affichage des amis de l'utilisateur et son nombre; chaque ami est placé dans une grille à 3 colonnes où l'on peut voir sa photo de profil et son nom 
   * Contenu de la ligue : 
-    * Affichage des informations essentielles telles que : 
+    * Affichage des [informations essentielles](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/social/LeagueContentScreen.kt) telles que : 
       * Barre d'information et de navigation : 
         * Flèche pour retourner en arrière
         * Photo et nom de ligue 
         * Bouton de modification si l'utilisateur est le propriétaire de la ligue; fait apparaître un pop-up pour modifier la photo et/ou le nom de la ligue
       * Le niveau de la ligue avec une barre d'expérience
       * Le code de la ligue avec un bouton permettant de partager
-    * Informations sur les membres de la ligue : nombre de membres et liste des membres avec leur photo de profil, leur nom, leur niveau et leur classement (le propriétaire est identifiable par l'étoile)
-    * Informations sur les statistiques de la ligue; possibilité de choisir une "unité de mesure" pour la consommation totale
-    * Historique des publications de la ligue depuis sa création
+    * Informations sur les [membres](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueMembersContent.kt) de la ligue : nombre de membres et liste des membres avec leur photo de profil, leur nom, leur niveau et leur classement (le propriétaire est identifiable par l'étoile)
+    * Informations sur les [statistiques](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueStatsContent.kt) de la ligue; possibilité de choisir une "unité de mesure" pour la consommation totale
+    * [Historique](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueHistContent.kt) des publications de la ligue depuis sa création
 
 ### Ce qui reste à faire
 * Toutes les interactions qui manipulent des données qui seront présentent dans notre base de données sont à revoir, telles que: la gestion des ligues, des amis, des publications ou encore du profil.
