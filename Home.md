@@ -37,7 +37,7 @@ La principale différence par rapport à notre première ébauche de projet est 
       * Le code de la ligue avec un bouton permettant de partager
     * Informations sur les [membres](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueMembersContent.kt) de la ligue : nombre de membres et liste des membres avec leur photo de profil, leur nom, leur niveau et leur classement (le propriétaire est identifiable par l'étoile)
     * Informations sur les [statistiques](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueStatsContent.kt) de la ligue; possibilité de choisir une "unité de mesure" pour la consommation totale
-    * [Historique](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueHistContent.kt) des publications de la ligue depuis sa création
+    * [Historique](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueHistContent.kt) des publications de la ligue depuis sa création, possibilité de trier du plus ou moins récent ou inversement
 
 ### Ce qui reste à faire
 * Toutes les interactions qui manipulent des données qui seront présentent dans notre base de données sont à revoir, telles que: la gestion des ligues, des amis, des publications ou encore du profil.
@@ -46,4 +46,3 @@ La principale différence par rapport à notre première ébauche de projet est 
 * Menu social : 
   * Accueil : 
     * Redirection vers le profil de l'ami(e) si on clique sur lui/elle
-    * Tri des publications en fonction de la date
