@@ -3,3 +3,47 @@
 Cette application mobile est un projet étudiant de [Croguennoc Romain](https://github.com/CroguennocRomain), [Menard Paul](https://github.com/PaulDranem) et [Paitier Mathias](https://github.com/mpaitier). Le but de cette application est de pouvoir partager sa consommation d'alcool avec ses amis tout en étant en compétition avec ces derniers.
 
 Sur ce wiki vous trouverez diverses informations sur le développement de notre application.
+
+## Informations sur l'environnement et l'application
+Notre application a été conçue pour les téléphones, principalement pour des téléphones en 1080 x 2400 px. Notre application fonctionne aussi bien sur Android 7 (Nougat) que sur Android 15 (VanillaIceCream).
+
+## Modifications par rapport au projet initial
+La principale différence par rapport à notre première ébauche de projet est la disparition de la fonctionnalité de la carte. En effet, il nous fallait réduire le nombre de fonctionnalités pour pouvoir mener à bien notre projet. Nous pouvons aussi noter que les badges à acquérir n'apparaissent désormais plus sur l'écran principal. De plus, nous avons ajouté un bouton d'ajout rapide d'ami lors de la recherche d'utilisateurs.
+
+## Rapport d'avancement
+
+### Ce qui a été fait 
+* Interactions générales :
+  * Barres de navigations en bas et en haut de l'écran
+  * Redirection vers une ligue si interaction
+* Menu principal : 
+* Menu du profil : 
+* Menu social : 
+  * Accueil : 
+    * Barre de recherche qui permet d'afficher les utilisateurs
+    * Ajout rapide d'ami depuis la recherche (bière qui se vide et se rempli en fonction de l'état de l'amitié)
+    * Affichage des ligues de l'utilisateur et son nombre; chaque ligue affiche sa photo, son nom, son nombre d'utilisateurs et la position de l'utilisateur
+    * Bouton d'ajout de ligue : 
+      * Création d'une ligue (**nom de ligue** et photo de ligue non obligatoire)
+      * Ajout par l'entrée d'un code
+    * Affichage des amis de l'utilisateur et son nombre; chaque ami est placé dans une grille à 3 colonnes où l'on peut voir sa photo de profil et son nom 
+  * Contenu de la ligue : 
+    * Affichage des informations essentielles telles que : 
+      * Barre d'information et de navigation : 
+        * Flèche pour retourner en arrière
+        * Photo et nom de ligue 
+        * Bouton de modification si l'utilisateur est le propriétaire de la ligue; fait apparaître un pop-up pour modifier la photo et/ou le nom de la ligue
+      * Le niveau de la ligue avec une barre d'expérience
+      * Le code de la ligue avec un bouton permettant de partager
+    * Informations sur les membres de la ligue : nombre de membres et liste des membres avec leur photo de profil, leur nom, leur niveau et leur classement (le propriétaire est identifiable par l'étoile)
+    * Informations sur les statistiques de la ligue; possibilité de choisir une "unité de mesure" pour la consommation totale
+    * Historique des publications de la ligue depuis sa création
+
+### Ce qui reste à faire
+* Toutes les interactions qui manipulent des données qui seront présentent dans notre base de données sont à revoir, telles que: la gestion des ligues, des amis, des publications ou encore du profil.
+* Menu principal : 
+* Menu du profil : 
+* Menu social : 
+  * Accueil : 
+    * Redirection vers le profil de l'ami(e) si on clique sur lui/elle
+    * Tri des publications en fonction de la date
