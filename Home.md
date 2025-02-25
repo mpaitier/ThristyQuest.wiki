@@ -17,7 +17,14 @@ La principale différence par rapport à notre première ébauche de projet est 
   * Barres de navigations en [bas](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/BottomNavBar.kt) et en [haut](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/TopBar.kt) de l'écran
   * Redirection vers une ligue si interaction
 * [Menu principal](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/MainMenuScreen.kt) : 
-* [Menu du profil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/ProfileScreen.kt) : 
+* Menu profil
+  * [profil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/ProfileScreen.kt) : 
+    * Bouton de tri 
+    * Informations concernant chaque boisson liée au profil
+    * Statistiques du profil
+    * badges débloqués par le profil
+    * Edit du profil
+  * [paramètres](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/SettingsScreen.kt) :
 * Menu social : 
   * [Accueil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/social/SocialScreen.kt) : 
     * Barre de recherche qui permet d'afficher les utilisateurs
