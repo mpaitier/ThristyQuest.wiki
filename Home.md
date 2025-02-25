@@ -27,7 +27,7 @@ La principale différence par rapport à notre première ébauche de projet est 
       * Menu scrollable des publications passées du compte
       * On peut cliquer sur une publication pour voir plus d'informations la concernant
 * Menu profil
-  * Une page d'inscription pour se créer un compte (ou se connecter)
+  * Une page d'[inscription](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/LoginScreen.kt) pour se créer un compte (ou se connecter)
   * [profil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/ProfileScreen.kt) : 
     * Bouton de tri 
     * Informations concernant chaque boisson liée au profil
