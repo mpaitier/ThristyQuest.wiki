@@ -60,7 +60,7 @@ La principale différence par rapport à notre première ébauche de projet est 
     * Informations sur les [statistiques](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueStatsContent.kt) de la ligue; possibilité de choisir une "unité de mesure" pour la consommation totale
     * [Historique](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/LeagueHistContent.kt) des publications de la ligue depuis sa création, possibilité de trier du plus ou moins récent ou inversement
 
-### Ce qui reste à faire
+### Ce qu'il reste à faire
 * Toutes les interactions qui manipulent des données qui seront présentent dans notre base de données sont à revoir, telles que: la gestion des ligues, des amis, des publications ou encore du profil.
 * Modifier la police d'écriture de l'application
 * Retenir les informations de connexion pour ne pas avoir à se connecter à chaque fois
