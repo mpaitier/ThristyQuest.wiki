@@ -31,13 +31,16 @@ La principale différence par rapport à notre première ébauche de projet est 
   * [profil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/ProfileScreen.kt) : 
     * Bouton de tri 
     * Informations concernant chaque boisson liée au profil
-    * Statistiques du profil
-    * badges débloqués par le profil
+    * Statistiques détaillées du profil
+    * badges débloqués par le profil avec étapes de déverrouillage
     * Edit du profil
+      * changement Nom, Prénom, Âge
+      * changement photo de profil
   * [paramètres](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/SettingsScreen.kt) :
     * Modification du thème
     * Activation ou non des notifications
     * Informations liés à l'application
+    * déconnexion
 * Menu social : 
   * Redirection vers le [profil de l'ami(e)](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/social/FriendProfileScreen.kt) si on clique sur lui/elle
   * [Accueil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/social/SocialScreen.kt) : 
