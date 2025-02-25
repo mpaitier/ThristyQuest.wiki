@@ -18,15 +18,16 @@ La principale différence par rapport à notre première ébauche de projet est 
   * Redirection vers une ligue si interaction
 * Menu principal
   * [MainMenu](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/MainMenuScreen.kt) :
-    * Section "Top Boisson" (qui affiche les boissons qui donnent le plus de points actuellement (change en fonction des boissons rarements utilisées)
+    * Section "Top Boisson" (qui affiche les boissons qui donnent le plus de points actuellement (change en fonction des boissons rarement utilisées)
     * Section "Ajouter une boisson" : 
       * Lorsque l'on clique dessus, un menu s'affiche pour entrer des informations sur la boisson (pour l'instant les informations ne servent pas)
       * Bouton valider et annuler
       * Entrées textes pour l'utilisateur
     * Section "Historique des publications" : 
       * Menu scrollable des publications passées du compte
-      * On peut cliquer sur une publication pour voir plus d'informatuions la concernant
+      * On peut cliquer sur une publication pour voir plus d'informations la concernant
 * Menu profil
+  * Une page d'inscription pour se créer un compte (ou se connecter)
   * [profil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/ProfileScreen.kt) : 
     * Bouton de tri 
     * Informations concernant chaque boisson liée au profil
@@ -38,6 +39,7 @@ La principale différence par rapport à notre première ébauche de projet est 
     * Activation ou non des notifications
     * Informations liés à l'application
 * Menu social : 
+  * Redirection vers le [profil de l'ami(e)](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/social/FriendProfileScreen.kt) si on clique sur lui/elle
   * [Accueil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/social/SocialScreen.kt) : 
     * Barre de recherche qui permet d'afficher les utilisateurs
     * Ajout rapide d'ami depuis la recherche (bière qui se vide et se rempli en fonction de l'état de l'amitié)
@@ -61,11 +63,9 @@ La principale différence par rapport à notre première ébauche de projet est 
 ### Ce qui reste à faire
 * Toutes les interactions qui manipulent des données qui seront présentent dans notre base de données sont à revoir, telles que: la gestion des ligues, des amis, des publications ou encore du profil.
 * Modifier la police d'écriture de l'application
-* Une page d'inscription pour se créer un compte (ou se connecter)
+* Retenir les informations de connexion pour ne pas avoir à se connecter à chaque fois
 * Menu principal : 
   * Gestion de la publication (appareil photo, noter sur un serveur toutes les informations d'une publication)
-  * Plus bel afficahge des publications lorsque l'on clique sur une pour avoir plus d'informations
-* Menu du profil : 
-* Menu social : 
-  * Accueil : 
-    * Redirection vers le profil de l'ami(e) si on clique sur lui/elle
+  * Plus bel affichage des publications lorsque l'on clique sur une pour avoir plus d'informations
+
+  
