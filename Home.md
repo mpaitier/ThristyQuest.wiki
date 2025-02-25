@@ -51,7 +51,11 @@ La principale différence par rapport à notre première ébauche de projet est 
 
 ### Ce qui reste à faire
 * Toutes les interactions qui manipulent des données qui seront présentent dans notre base de données sont à revoir, telles que: la gestion des ligues, des amis, des publications ou encore du profil.
+* Modifier la police d'écriture de l'application
+* Une page d'inscription pour se créer un compte (ou se connecter)
 * Menu principal : 
+  * Gestion de la publication (appareil photo, noter sur un serveur toutes les informations d'une publication)
+  * Plus bel afficahge des publications lorsque l'on clique sur une pour avoir plus d'informations
 * Menu du profil : 
 * Menu social : 
   * Accueil : 
