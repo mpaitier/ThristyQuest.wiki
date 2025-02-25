@@ -16,7 +16,16 @@ La principale différence par rapport à notre première ébauche de projet est 
 * Interactions générales :
   * Barres de navigations en [bas](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/BottomNavBar.kt) et en [haut](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/components/TopBar.kt) de l'écran
   * Redirection vers une ligue si interaction
-* [Menu principal](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/MainMenuScreen.kt) : 
+* Menu principal
+  * [MainMenu](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/MainMenuScreen.kt) :
+    * Section "Top Boisson" (qui affiche les boissons qui donnent le plus de points actuellement (change en fonction des boissons rarements utilisées)
+    * Section "Ajouter une boisson" : 
+      * Lorsque l'on clique dessus, un menu s'affiche pour entrer des informations sur la boisson (pour l'instant les informations ne servent pas)
+      * Bouton valider et annuler
+      * Entrées textes pour l'utilisateur
+    * Section "Historique des publications" : 
+      * Menu scrollable des publications passées du compte
+      * On peut cliquer sur une publication pour voir plus d'informatuions la concernant
 * Menu profil
   * [profil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/ProfileScreen.kt) : 
     * Bouton de tri 
