@@ -67,5 +67,6 @@ La principale différence par rapport à notre première ébauche de projet est 
 * Menu principal : 
   * Gestion de la publication (appareil photo, noter sur un serveur toutes les informations d'une publication)
   * Plus bel affichage des publications lorsque l'on clique sur une pour avoir plus d'informations
-
+* Profil : 
+  * Pouvoir trier la collection en fonction du nom, de l'XP et de la date de dernière modification; pouvoir choisir l'ordre croissant ou décroissant
   
