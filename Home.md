@@ -25,6 +25,9 @@ La principale différence par rapport à notre première ébauche de projet est 
     * badges débloqués par le profil
     * Edit du profil
   * [paramètres](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/SettingsScreen.kt) :
+    * Modification du thème
+    * Activation ou non des notifications
+    * Informations liés à l'application
 * Menu social : 
   * [Accueil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/social/SocialScreen.kt) : 
     * Barre de recherche qui permet d'afficher les utilisateurs
