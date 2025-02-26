@@ -29,7 +29,7 @@ La principale différence par rapport à notre première ébauche de projet est 
 * Menu profil
   * Une page d'[inscription](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/LoginScreen.kt) pour se créer un compte (ou se connecter)
   * [profil](https://github.com/mpaitier/ThristyQuest/blob/main/app/src/main/java/com/example/thirstyquest/ui/screens/ProfileScreen.kt) : 
-    * Bouton de tri 
+    * Bouton de tri en fonction du niveau de chaque boisson ou en fonction de son nom
     * Informations concernant chaque boisson liée au profil
     * Statistiques détaillées du profil
     * badges débloqués par le profil avec étapes de déverrouillage
@@ -71,5 +71,5 @@ La principale différence par rapport à notre première ébauche de projet est 
   * Gestion de la publication (appareil photo, noter sur un serveur toutes les informations d'une publication)
   * Plus bel affichage des publications lorsque l'on clique sur une pour avoir plus d'informations
 * Profil : 
-  * Pouvoir trier la collection en fonction du nom, de l'XP et de la date de dernière modification; pouvoir choisir l'ordre croissant ou décroissant
+  * Pouvoir trier la collection en fonction de la date de dernière modification
   
