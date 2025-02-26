@@ -10,6 +10,8 @@ Notre application a été conçue pour les téléphones, principalement pour des
 ## Modifications par rapport au projet initial
 La principale différence par rapport à notre première ébauche de projet est la disparition de la fonctionnalité de la carte. En effet, il nous fallait réduire le nombre de fonctionnalités pour pouvoir mener à bien notre projet. Nous pouvons aussi noter que les badges à acquérir n'apparaissent désormais plus sur l'écran principal. De plus, nous avons ajouté un bouton d'ajout rapide d'ami lors de la recherche d'utilisateurs.
 
+De plus on a également fait quelques changements de design par exemple par rapport à ce qu'on avait prévu (affichage de donnée sur deux lignes plutôt qu'une, ou utilisation de bouton "Valider"/"Anuller" plutot que des logos "V"/"X" après avoir testé les deux possibilités.
+
 ## Rapport d'avancement
 
 ### Ce qui a été fait 
@@ -65,11 +67,11 @@ La principale différence par rapport à notre première ébauche de projet est 
 
 ### Ce qu'il reste à faire
 * Toutes les interactions qui manipulent des données qui seront présentent dans notre base de données sont à revoir, telles que: la gestion des ligues, des amis, des publications ou encore du profil.
-* Modifier la police d'écriture de l'application
+* Modifier la police d'écriture de l'application.
+*Gérer la classe publication pour qu'on puisse afficher les publications sur les différents écrans
 * Retenir les informations de connexion pour ne pas avoir à se connecter à chaque fois
 * Menu principal : 
   * Gestion de la publication (appareil photo, noter sur un serveur toutes les informations d'une publication)
-  * Plus bel affichage des publications lorsque l'on clique sur une pour avoir plus d'informations
 * Profil : 
   * Pouvoir trier la collection en fonction de la date de dernière modification
   
