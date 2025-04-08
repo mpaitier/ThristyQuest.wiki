@@ -1,4 +1,4 @@
-## Rapport d'avancement
+## Rapport d'avancement de la version **Alpha**
 
 ### Ce qui a été fait 
 * Interactions générales :
