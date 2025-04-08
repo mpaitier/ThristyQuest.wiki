@@ -14,3 +14,5 @@ Etant donné que nous n'avions aucune expérience avec **Firebase**, notre proto
 * Adapter la taille des images partout où elles apparaissent
 * Avoir des images de base pour le profil et la ligue à la création
 * Le contenu du profil ami  
+* Gestion des badges
+* Affichage des préférence dans les statistiques utilisateur
