@@ -1,1 +1,3 @@
-Voici l'avancement du projet pour la version bêta de ThirstyQuest
+## Rapport d'avancement de la version **Bêta**
+
+### Ce qui a été fait 
