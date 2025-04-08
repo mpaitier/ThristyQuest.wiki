@@ -16,3 +16,8 @@ Etant donné que nous n'avions aucune expérience avec **Firebase**, notre proto
 * Le contenu du profil ami  
 * Gestion des badges
 * Affichage des préférence dans les statistiques utilisateur
+* N'afficher que les catégories où on a consommé dans la collection
+* Lors de la modification du profil, afficher la photo de profil
+* Afficher réellement les boissons en tendance
+* Faire varier les points des catégories
+* Etoffer les catégories
