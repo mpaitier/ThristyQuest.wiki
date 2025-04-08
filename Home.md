@@ -15,4 +15,5 @@ De plus on a également fait quelques changements de design par exemple par rapp
 ## Voici les rapports d'avancements de nos différentes versions
 
 [Version alpha](https://github.com/mpaitier/ThristyQuest/wiki/Alpha)
-[Version bêta](https://github.com/mpaitier/ThristyQuest/wiki/Beta)
+
+[Version bêta](https://github.com/mpaitier/ThristyQuest/wiki/Bêta)
