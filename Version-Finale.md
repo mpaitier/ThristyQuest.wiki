@@ -1,12 +1,12 @@
 ## Présentation des membres de l'équipe responsable du projet **Thirst Quest**
 
 ### Expérience initiale
-* Mathias PAITHIER : 
+* Mathias PAITIER : cursus spécialisé en informatique depuis 3 ans, création plusieurs sites web et de 3 jeux vidéos. Aucune base de développement mobile.
 * Romain CROGUENNOC : 
 * Paul MENARD : assez peu d'informatique, bases de Java, bases d'applis mobiles sur unity (et autres languages comme python).
 
 ### Contributions
-* Mathias PAITHIER : 
+* Mathias PAITIER : Création de la navigation entre les pages, création du thème, pages d'inscription et de connexion, pages principale du menu social , recherche d'utilisateurs, possibilité de créer et rejoindre des ligues, pages de ligues (front pour toutes et back pour toutes exceptées la gestion des photos), remplissage des catégories (noms et photos), pop-up de prévention, graphique de statistiques, bouton d'ajout d'ami, gestion des statistiques à l'ajout d'une publication (ligues et utilisateur), système d'expérience.
 * Romain CROGUENNOC : 
 * Paul MENARD : Ajout de la gestion des photos de profil et de ligue, système de publication (de l'ajout depuis l'écran principal à l'affichage dans l'historique sur l'écran principal), mise en place du système de points (et classement des top boissons).
 
