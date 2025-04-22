@@ -1,1 +1,15 @@
-Présentez pour chaque membre l'expérience initiale (et éventuellement des intérêt ou toute autre information) pertinente pour l'informatique spatiale et le projet (ex., des connaissances avec Unity, avec un outil de modélisation 3D, etc.)
+## Présentation des membres de l'équipe responsable du projet **Thirst Quest**
+
+### Expérience initiale
+* Mathias PAITHIER : 
+* Romain CROGUENNOC : 
+* Paul MENARD : 
+
+### Contributions
+* Mathias PAITHIER : 
+* Romain CROGUENNOC : 
+* Paul MENARD : 
+
+### Autocritiques
+
+
