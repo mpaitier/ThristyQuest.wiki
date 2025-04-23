@@ -2,7 +2,9 @@
 
 ### Expérience initiale
 * Mathias PAITIER : cursus spécialisé en informatique depuis 3 ans, création plusieurs sites web et de 3 jeux vidéos. Aucune base de développement mobile.
+
 * Romain CROGUENNOC : cursus spécialisé en informatique depuis 3 ans, maitrise de langage C/C++, python, php, JS... Création de plusieurs sites web ainsi que de 1 jeu vidéo. Bases en Java mais aucune en développement mobile
+
 * Paul MENARD : assez peu d'informatique, bases de Java, bases d'applis mobiles sur unity (et autres languages comme python).
 
 ### Contributions
